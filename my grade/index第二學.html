@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>1Campus - 智慧校園整合服務</title> 
+    </head>
+    <body>
+        <h2><img src="文山.png" alt="孝珍"style="height:62px; width:auto; vertical-align:middle;"><span> <img src="籃筐.png" alt="系統出現錯誤" style="height:40px; margin-left:110px; margin-top: 65px; vertical-align:middle;"></span><span style="color: black; position: relative; top: 30px;"> 評量成績</span></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 0px;">
+<form style="font-size: 16px;">
+  <select id="mySelect" style="margin-left: 110px; font-size: 15px; height: 40px; padding: 10px;width: 300px;border-color: darkturquoise;border-radius: 10px;">
+    <option value="file:///Users/michael/Desktop/my%20grade/index%E6%8B%B7%E8%B2%9D.html#">114學年度第2學期</option>
+<option value="file:///Users/michael/Desktop/my%20grade/index.html">114學年度第1學期</option>  
+</select>
+</form>
+
+<script>
+  const select = document.getElementById("mySelect");
+  select.addEventListener("change", function() {
+    const url = this.value;
+    if (url) {
+      window.location.href = url;
+    }
+  });
+</script>
+ <form style="font-size: 16px;">
+  <select id="me" style="margin-left: 20px; font-size: 15px; height: 40px; padding: 10px;width: 300px;border-color: darkturquoise;border-radius: 10px;">
+    <option value="file:///Users/michael/Desktop/my%20grade/index.html">總覽</option> 
+    <option value="#">第一次定期</option>
+</select>
+</form>
+
+<script>
+  const select2 = document.getElementById("me");
+  select.addEventListener("change", function() {
+    const url = this.value;
+    if (url) {
+      window.location.href = url;
+    }
+  });
+</script>
+
+<form style="font-size: 16px;">
+  <select id="e" style="margin-left: 20px; font-size: 15px; height: 40px; padding: 10px;width: 300px;border-color: darkturquoise;border-radius: 10px;">
+    <option value="file:///Users/michael/Desktop/my%20grade/index.html">科目成績</option> 
+    <option value="#">領域成績</option>
+</select>
+</form>
+
+<script>
+  const select3 = document.getElementById("e");
+  select.addEventListener("change", function() {
+    const url = this.value;
+    if (url) {
+      window.location.href = url;
+    }
+  });
+</script>
+
+</div>
+
+        <!-- 表格製作 -->
+         <div style="display: flex; flex-wrap: wrap; gap: 0px; margin-left: 0px; margin-top: 0px;">
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 110px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 30px;">國語文-國語文</th>
+                <th style="font-size: medium; font-weight: 390;">權數5</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+<!-- 英文的表格 -->
+<table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 30px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 40px; padding-right: 40px;">英語-英語文</th>
+                <th style="font-size: medium; font-weight: 390;">權數3</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 30px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 55px; padding-right: 55px">數學-數學</th>
+                <th style="font-size: medium; font-weight: 390;">權數4</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 110px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 45px; padding-right: 45px">社會-歷史</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 30px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 50px; padding-right: 50px">社會-地理</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 30px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 16px; padding-right: 16px;">社會-公民與社會</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 110px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 20px; padding-right: 20px;">自然科學-理化</th>
+                <th style="font-size: medium; font-weight: 390;">權數2</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 25px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 0px; padding-right: 0px;">自然科學-地球科學</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 30px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 60px; padding-right: 60px">藝術-音樂</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 105px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 17px; padding-right: 17px;">健康與體育-體育</th>
+                <th style="font-size: medium; font-weight: 390;">權數2</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 25px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 33px; padding-right: 33px;">綜合活動-童軍</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 35px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 43px; padding-right: 43px;">綜合活動-家政</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 105px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 30px; padding-right: 30px;">科技-生活科技</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 28px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 65px; padding-right: 65px;">AI智慧人</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid darkturquoise;font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 43px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 50px; padding-right: 50px;">做個書法達人</th>
+                <th style="font-size: medium; font-weight: 390;">權數1</th>
+                <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+                <th style="font-size: medium; font-weight: 390;">平時評量</th>
+            </tr>            
+        </table>
+         <table style="border:1px solid rgb(255, 157, 0);font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 100px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 0px;padding-right: 0px;">加權平均(八大領域)</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+            </tr>            
+        </table>
+        <table style="border:1px solid rgb(255, 157, 0);font-size: 40px;border-radius: 6px;
+box-shadow: 4px 4px 40px rgba(0,0,0,0.3);margin: 50px; padding: 50px; margin-left: 15px;margin-top: 30px;">
+            <tr>
+                <th style="font-size: 26px; font-weight: 450;padding-left: 0px;padding-right: 0px;">加權平均(含彈性課程)</th>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th><th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+             <tr>   
+                <th style="font-size: medium; font-weight: 390;">第一次定期</th>
+                <th style="font-size: medium; font-weight: 390;">第二次定期</th>
+            </tr>
+            <tr>
+                    <th style="font-size: medium; font-weight: 390;">-</th>
+                </tr>
+            <tr>
+                <th style="font-size: medium; font-weight: 390;">第三次定期</th>
+            </tr>            
+        </table>
+        </div>
+        <p style="margin-left: 60px;"><em><a href="https://www.wsm.kh.edu.tw/bin/home.php">瞭解更多有關於文山高中的資訊</a></em></p>
+        <p style="margin-left: 61px;"><em><a href="#">© 2018 Wun Shan Senior High School  學校地址:高雄市鳥松區大埤路31號<br>
+電話：07-7777272(總機) <br>
+07-2624495(網路電話) 傳真：07-7807791<br>
+Email: wsmsir@mail.wsm.kh.edu.tw<br>
+No.31, Da-pi Rd., Niao-song District, Kaohsiung City 83341, Taiwan (R.O.C.)<br>
+各處室學期中上班時間：週一至週五 08：00-17：00<br>
+各處室寒暑假上班時間：週一至週五 08：00-16：30</a></em></p>
+<p style="color: crimson; text-align: center; margin-top: 50px;">
+  © 2025 高雄市立文山高中附設國中
+</p>
+    </body>
+</html>
